@@ -314,7 +314,15 @@ main section:not(.bio) { padding-top: 54px; }
 
 .news-body em { color: var(--ink); font-style: italic; }
 
-/* ── Presentations ────────────────────────────────────────── */
+/* ── Publications and presentations ──────────────────────── */
+.pub-group-title {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.pub-list + .pub-group-title { margin-top: 24px; }
+
 .pub-list { list-style: none; counter-reset: pub; }
 
 .pub-list li {
